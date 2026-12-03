@@ -1,0 +1,56 @@
+# Python 字节码 / 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 依赖与构建产物
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# 测试与工具缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# WorkBuddy 工作区数据
+.workbuddy/
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# 含硬编码密钥的本地测试脚本，不入库
+apiKey.py
+
+# 大体积课程资料
+*.docx
+
+# 项目运行时产生的数据
+chroma_db/
+Data/
+chat_history/
+MD5_data.text
+
+# 日志
+*.log
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
